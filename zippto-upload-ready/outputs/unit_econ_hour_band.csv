@@ -1,0 +1,4 @@
+hour_band,orders,aov_gmv,avg_discount,avg_delivery_fee,net_rev_per_order,rider_cost_per_order,packaging_per_order,store_cost_per_order,cm_per_order,refund_margin_loss_per_order,cm_per_order_incl_refund_gm
+00-04 (Night),29343,475.08,10.84,11.58,113.71,58.0,7.0,70.23,-21.52,2.84,-24.36
+06-22 (Day),129727,575.28,11.73,15.0,138.98,34.0,7.0,0.0,97.98,2.29,95.7
+22-24 (Late Eve),14656,575.48,11.74,15.0,139.02,42.0,7.0,0.0,90.02,2.34,87.68
